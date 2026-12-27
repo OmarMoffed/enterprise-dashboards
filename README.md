@@ -1,4 +1,14 @@
-## 📷 Dashboard Gallery
+# Enterprise Dashboards
+
+A few dashboard screenshots from BI work I have done over the years — telecom operations, sales performance, and government statistics, in English and Arabic.
+
+I keep them here as a visual reference for layout and chart choices. The data behind them is not included.
+
+## Stack
+
+Tableau, Power BI, SQL.
+
+## Gallery
 
 ### Telecom Operations Dashboard
 
@@ -27,7 +37,3 @@
 ### Operational Processing Dashboard
 
 ![Operational Processing](05_operational_processing_arabic.jpg)
-
----
-
-⭐ If you found this useful, consider giving it a star.
